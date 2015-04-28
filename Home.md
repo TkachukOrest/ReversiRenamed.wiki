@@ -1,2 +1,2 @@
 UML Diagram for game engine:
-![UML](http://cs609529.vk.me/u259383598/docs/79bfd328a736/Game_Engine_UML.png?extra=-BRGonRp1vgX3gfl5BtGw2jpFVIdXWyY8nGH8qrYETIpvhYGPEcTrAyh_eZXHLKrDgeT_9XopRli_57yh5VEOgMd1KNrTQw)
+![UML](http://s019.radikal.ru/i608/1504/00/0d726ed0de91.png)
