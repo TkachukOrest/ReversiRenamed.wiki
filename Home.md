@@ -1,4 +1,4 @@
 UML Diagram for game engine(radikal):
 ![UML](http://s019.radikal.ru/i608/1504/00/0d726ed0de91.png)
 UML Diagram for game engine(vk-doc):
-![](http://cs609529.vk.me/u259383598/docs/c4c97e8ef8b7/Game_Engine_UML.png?extra=fBSowGDOPpNqHKRH53CtbPJtWKhJBke-ULlikZfQ-p89v3CO2UegUIWI7Vi3t_72dwDNnVjYi9QpCNUkUs-6lsC2m3B4Kq4)
+![](http://cs609529.vk.me/u259383598/docs/a2707678dcb2/Game_Engine_UML.png?extra=lCTXmVFmRrlBFRS6PBSRIFRaxZjgOFy5EIYVCE1KS6w5LkSNxMxvXq9wmcivg7s_6n5xn-w-misRPufjVTouwJS6fVS0QuM)
