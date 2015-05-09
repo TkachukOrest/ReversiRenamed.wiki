@@ -6,9 +6,11 @@
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/FieldDiagram.png)
 
 4) Game Diagram (after review) (https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/GameDiagram.png):
+
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/GameDiagram.png)
 
 5) IAI&&MinMaxAI Diagram (after review) (https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/IAIDiagram.png)
+
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/IAIDiagram.png)
 
 6) GameState Diagram (after review)
