@@ -10,4 +10,5 @@
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/IAIDiagram.png)
 6) GameState Diagram (after review)
 (https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/GameStateDiagram.png)
+
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/GameStateDiagram.png)
