@@ -3,6 +3,7 @@
 2) Updated Diagram (after review)(https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/Diagram.png):
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/Diagram.png)
 3) Field Diagram (after review) (https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/FieldDiagram.png):
+
 ![](https://raw.githubusercontent.com/TkachukOrest/ReversiRenamed/Phase2/About%20project/Diagrams/FieldDiagram.png)
 
 4) Game Diagram (after review) (https://github.com/TkachukOrest/ReversiRenamed/blob/Phase2/About%20project/Diagrams/GameDiagram.png):
